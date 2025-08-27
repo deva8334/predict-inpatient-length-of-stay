@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Length of Stay Predictor</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="main-container">
+
+    <h1>🏥 Inpatient Length of Stay Predictor</h1>
+
+    <!-- 📦 Combined Form Box -->
+    <div class="form-box">
+      <h2>📝 Enter Patient & Prediction Info</h2>
+      <form id="predictionForm">
+        <label for="patientName">Full Name</label>
+        <input type="text" id="patientName" placeholder="John Doe" required />
+
+        <label for="age">Age</label>
+        <input type="number" id="age" min="0" max="120" required />
+
+        <label for="gender">Gender</label>
+        <select id="gender" required>
+          <option value="" disabled selected>Select gender</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <label for="disease">Disease Type</label>
+        <select id="disease" required>
+          <option value="" disabled selected>Select disease</option>
+          <option value="Cardiac">Cardiac</option>
+          <option value="Orthopedic">Orthopedic</option>
+          <option value="Respiratory">Respiratory</option>
+          <option value="Infectious">Infectious</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <label for="surgery">Surgery Type</label>
+        <select id="surgery" required>
+          <option value="" disabled selected>Select surgery type</option>
+          <option value="Major">Major</option>
+          <option value="Minor">Minor</option>
+          <option value="None">None</option>
+        </select>
+
+        <button type="submit">🔮 Predict Stay Duration</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </form>
+    </div>
+
+    <!-- 📤 Result Box -->
+    <div id="result" class="result-box" style="display: none;"></div>
+
+    <!-- 🗂️ History -->
+    <div id="history"></div>
+
+    <!-- 🔔 Disclaimer -->
+    <div class="note">
+      ⚠️ This tool is a demo. Do not use it for real medical decisions.
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
